@@ -38,7 +38,7 @@ Its main purposes are to:
   
 This documentation approach makes each problem easier to understand, review, and revisit during exam preparation.
 
-## 💻 Language and Development Tools
+## Language and Development Tools
 
 | Component | Technology |
 |---|---|
