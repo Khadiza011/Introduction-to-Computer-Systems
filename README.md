@@ -1,63 +1,85 @@
+<p align="center">
+  <img src="./assets/ics-banner.svg" alt="Introduction to Computer Systems — ICS" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://en.cppreference.com/w/c"><img src="https://img.shields.io/badge/Language-C-237653?style=flat-square&amp;labelColor=192e25" alt="C language"></a>
+  <a href="https://www.codeblocks.org/"><img src="https://img.shields.io/badge/IDE-Code%3A%3ABlocks-237653?style=flat-square&amp;labelColor=192e25" alt="Code::Blocks"></a>
+  <a href="https://gcc.gnu.org/"><img src="https://img.shields.io/badge/Compiler-GCC-237653?style=flat-square&amp;labelColor=192e25" alt="GCC"></a>
+  <a href="./Problem%20Solving/"><img src="https://img.shields.io/badge/Practice-Problem%20Solving-237653?style=flat-square&amp;labelColor=192e25" alt="Problem Solving"></a>
+</p>
+
 # Introduction to Computer Systems (ICS)
 
 Welcome to my **Introduction to Computer Systems (ICS)** repository!
 
-This repository is dedicated to organizing my course materials, programming exercises, and problem-solving solutions developed throughout my ICS course. All programming examples and practice solutions are written in the **C programming language**.
+This repository brings together my course materials, programming exercises, and problem-solving solutions developed throughout the ICS course. All programming examples and practice solutions are written in **C**.
 
 The goal is to maintain a well-structured learning resource that supports academic revision, strengthens programming fundamentals, and encourages independent problem-solving.
 
 ## Purpose
 
-This repository serves as a centralized collection of my ICS learning materials and C programming practice.
-
-Its main purposes are to:
-
-- Organize programming exercises and course materials systematically.
-- Practice C programming through practical examples and problem-solving exercises.
+- Organize course materials and programming exercises systematically.
+- Strengthen C programming skills through practical examples.
 - Develop logical thinking and analytical skills.
 - Maintain clear documentation for future revision.
 - Improve code readability, correctness, and efficiency.
 - Build confidence in solving academic and competitive programming problems.
 
-## Topics Covered
+## Learning Modules
 
-- Introduction to C Programming
-- C Syntax, Data Types, and Variables
-- Built-in Functions
-- Basic Input and Output (Formatted I/O)
-- Arithmetic Operators
-- Relational and Logical Operators
-- Conditional Statements
-- `if`, `if-else`, and `if-else-if`
-- Nested `if-else`
-- `switch-case` Statements
-- Nested `switch-case`
-- Loops and Iterative Approaches
-- `for` and `while` Loops
-- Problem Solving
-  
-This documentation approach makes each problem easier to understand, review, and revisit during exam preparation.
+Explore the repository in the following suggested learning order.
+
+### 01 / [Basic Programs](./Basic%20Programs/)
+
+Introduction to C, syntax, variables, data types, built-in functions, and formatted input/output.
+
+### 02 / [Operators](./Operators/)
+
+Arithmetic, relational, and logical operators used to evaluate expressions and conditions.
+
+### 03 / [Conditional Statements](./Conditional%20Statements/)
+
+Decision-making using `if`, `if-else`, `if-else-if`, and nested `if-else` statements.
+
+### 04 / [Switch Case](./Switch%20Case/)
+
+Multi-way selection using `switch-case` and nested `switch-case` statements.
+
+### 05 / [Problem Solving](./Problem%20Solving/)
+
+Practical programming exercises, logical problem-solving, and iterative approaches using `for` and `while` loops.
+
+These modules make the covered topics easier to understand, review, and revisit during exam preparation. The module descriptions summarize course topics; they are not an exhaustive inventory of individual programs.
 
 ## Language and Development Tools
 
 | Component | Technology |
-|---|---|
+| :--- | :--- |
 | Programming Language | C |
-| IDE (Integrated Development Environment) | Code::Blocks |
+| IDE | Code::Blocks |
 | Compiler | GCC (GNU Compiler Collection) |
 | Version Control | Git |
 | Repository Hosting | GitHub |
 | Documentation | Markdown |
 
-### Compile a C Program
+## Getting Started
 
-Navigate to the folder containing the source file and run:
+Clone the repository:
+
+```bash
+git clone https://github.com/Khadiza011/Introduction-to-Computer-Systems.git
+```
+
+Navigate to the folder containing the source file.
+
+### Compile a C Program
 
 ```bash
 gcc ProgramName.c -o ProgramName
 ```
 
-For programs that use functions from `math.h`, you may need to link the math library:
+For programs using functions from `math.h`, you may need to link the math library:
 
 ```bash
 gcc ProgramName.c -o ProgramName -lm
@@ -65,37 +87,35 @@ gcc ProgramName.c -o ProgramName -lm
 
 ### Execute the Program
 
-**Linux/macOS:**
+**Linux/macOS**
 
 ```bash
 ./ProgramName
 ```
 
-**Windows:**
+**Windows (PowerShell)**
 
-```text
-ProgramName.exe
+```powershell
+.\ProgramName.exe
 ```
 
-Replace `ProgramName` with the actual name of the program you want to execute.
+Replace `ProgramName` with the actual source filename (without the `.c` extension). Alternatively, open the program in Code::Blocks and select **Build and Run**.
 
 ## Learning Approach
 
-This repository follows a structured, practice-oriented learning process.
+| Step | Action |
+| :--- | :--- |
+| 01 — Understand | Read the problem statement carefully. |
+| 02 — Analyze | Identify inputs, expected outputs, and required logic. |
+| 03 — Plan | Develop a step-by-step approach. |
+| 04 — Implement | Write the solution in C. |
+| 05 — Test | Verify sample and boundary inputs. |
+| 06 — Review | Improve readability, correctness, and efficiency. |
+| 07 — Document | Record the problem and solution for future revision. |
 
-1. **Understand** — Read the problem statement carefully.
-2. **Analyze** — Identify the inputs, expected outputs, and required logic.
-3. **Plan** — Develop a step-by-step solving approach.
-4. **Implement** — Write the solution using C.
-5. **Test** — Verify the program with sample and boundary inputs.
-6. **Review** — Improve readability, correctness, and efficiency.
-7. **Document** — Record the problem and solution for future revision.
-
-The emphasis is on understanding the logic behind each solution rather than simply memorizing code.
+The emphasis is on understanding the logic behind each solution rather than memorizing code.
 
 ## Coding Principles
-
-The programs in this repository aim to follow these principles:
 
 - **Readability:** Use meaningful variable names and clear formatting.
 - **Simplicity:** Prefer beginner-friendly solutions when appropriate.
@@ -104,3 +124,8 @@ The programs in this repository aim to follow these principles:
 - **Documentation:** Explain the approach and important concepts.
 - **Consistency:** Follow a uniform naming and folder structure.
 
+---
+
+<p align="center">
+  <sub>Understand the fundamentals. Build the logic. Practise consistently.</sub>
+</p>
